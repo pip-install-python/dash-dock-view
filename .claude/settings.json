@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm:*)",
+      "Bash(python:*)",
+      "Bash(pip:*)",
+      "Bash(pytest:*)",
+      "Bash(twine:*)",
+      "WebFetch(domain:dash.plotly.com)",
+      "WebFetch(domain:www.dash-mantine-components.com)",
+      "WebFetch(domain:dockview.dev)",
+      "WebFetch(domain:pypi.org)",
+      "WebFetch(domain:npmjs.com)",
+      "WebFetch(domain:github.com)"
+    ],
+    "deny": []
+  },
+  "model": "sonnet",
+  "codeStyle": {
+    "python": {
+      "indentSize": 4,
+      "lineLength": 100,
+      "quotes": "double"
+    },
+    "javascript": {
+      "indentSize": 4,
+      "quotes": "single",
+      "semicolons": true
+    }
+  }
+}
